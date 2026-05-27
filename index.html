@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#070B14" />
+    <title>VitalScan AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <noscript>VitalScan AI requires JavaScript to run.</noscript>
+    <div id="splash" class="splash" aria-hidden="true">
+      <div class="splash__inner">
+        <div class="brand-mark brand-mark--large" aria-hidden="true">
+          <svg viewBox="0 0 96 96" role="img">
+            <defs>
+              <linearGradient id="logoGradient" x1="12" x2="86" y1="20" y2="78">
+                <stop stop-color="#FF3B5C" />
+                <stop offset="1" stop-color="#00B4D8" />
+              </linearGradient>
+            </defs>
+            <path d="M48 8 80 20v24c0 20-13 34-32 44C29 78 16 64 16 44V20L48 8Z" fill="none" stroke="url(#logoGradient)" stroke-width="5" />
+            <path class="logo-pulse" d="M20 48h14l7-13 11 28 7-18h17" fill="none" stroke="url(#logoGradient)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="59" cy="45" r="4" fill="#00B4D8" />
+          </svg>
+        </div>
+        <h1>VitalScan AI</h1>
+        <p>Your Health. Understood.</p>
+        <div class="load-track"><span></span></div>
+        <small>Powered by calm AI</small>
+      </div>
+    </div>
+
+    <div id="app" class="app" aria-live="polite"></div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
